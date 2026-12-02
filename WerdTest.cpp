@@ -19,3 +19,11 @@ TEST(WerdTest, smoke_test) {
   Werd game("Secret");
   ASSERT_EQ( true, game.guess("Secret") );
 }
+
+TEST(GuesserTest, DistanceSix) {
+    Werd game("Secret");
+    unsigned int actual = game.distance("Secre");
+    ASSERT_EQ(1, actual);
+}
+
+
