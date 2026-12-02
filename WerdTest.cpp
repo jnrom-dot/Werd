@@ -26,8 +26,13 @@ TEST(GuesserTest, DistanceSix) {
     ASSERT_EQ(1, actual);
 }
 
+
 TEST(GuesserTest, MaximumDistance) {
     Guesser game("Secret");
-    unsigned int actual = game.distance("SecreTTops");
+    unsigned int actual = game.distance("Tecret");
     ASSERT_EQ(6, actual);
+}
+
+TEST(GuesserTest, NumberofGuesses){
+	unsigned bool actual = game.guesses("");
 }
